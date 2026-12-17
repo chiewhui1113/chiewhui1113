@@ -32,7 +32,7 @@
 | Role | Company | Period |
 | :--- | :--- | :--- |
 | 🤖 **Embodied AI Engineer** | **Devol Robots** | Jul 2026 – now |
-| 🪙 **Backend Development Engineer Intern** | **Bybit** | Jul 2026 – now |
+| 🪙 **Backend Development Engineer Intern** | **Bybit** | Jul 2026 – Jan 2027 |
 | 📑 **Research Assistant** | **HKUST** | Jun 2026 – Jul 2026 |
 | 🏦 **Full-Stack Java Developer Intern** | **iFAST Global Hub AI** | Nov 2025 – Feb 2026 |
 | 🐜 **Java Backend Intern** | **Ant International** | Nov 2024 – Feb 2025 |
